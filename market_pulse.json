@@ -2,66 +2,66 @@
   "version": "market-pulse-v0.6-beta",
   "status": "ok",
   "experimental": true,
-  "generated_at": "2026-12-18T10:09:12.366877+08:00",
-  "score": 97.3,
+  "generated_at": "2026-12-21T09:58:58.271566+08:00",
+  "score": 99.2,
   "state": "偏多",
   "emoji": "🟢",
-  "predicted_tw_close_ret": 2.579,
+  "predicted_tw_close_ret": 3.444,
   "consistency": "高",
-  "reason": "台指夜盤偏多、費半偏多、台股相對科技股偏空",
+  "reason": "台指夜盤偏多、台股相對科技股偏多、Brent偏空",
   "signals": {
     "tx_night": {
-      "value": 2.53,
-      "date": "20261217",
+      "value": 3.99,
+      "date": "20261218",
       "contract": "202701",
-      "last": 37849.0,
-      "volume": 41066.0,
+      "last": 40075.0,
+      "volume": 39465.0,
       "source": "TAIFEX OpenAPI"
     },
     "nasdaq": {
-      "value": 4.143871809497401,
-      "date": "2026-12-17",
-      "close": 24420.17578125,
+      "value": 1.916447814835509,
+      "date": "2026-12-18",
+      "close": 24888.1796875,
       "source": "Yahoo Finance"
     },
     "sox": {
-      "value": 8.64579051503689,
-      "date": "2026-12-17",
-      "close": 10180.0341796875,
+      "value": 0.14125579616419692,
+      "date": "2026-12-18",
+      "close": 10194.41015625,
       "source": "Yahoo Finance"
     },
     "us10y": {
-      "value": 1.5525993275183447,
-      "date": "2026-12-17",
-      "close": 4.970999717712402,
+      "value": 0.16093133554782035,
+      "date": "2026-12-18",
+      "close": 4.979000091552734,
       "source": "Yahoo Finance"
     },
     "brent": {
-      "value": 1.5084741786427491,
-      "date": "2026-12-17",
-      "close": 87.4800033569336,
+      "value": -1.8329193046148218,
+      "date": "2026-12-20",
+      "close": 88.37000274658203,
       "source": "Yahoo Finance"
     },
     "usdtwd": {
-      "value": 0.04536059829844952,
-      "date": "2026-12-18",
-      "close": 33.082000732421875,
+      "value": -0.14472128618809865,
+      "date": "2026-12-21",
+      "close": 33.05099868774414,
       "source": "Yahoo Finance"
     }
   },
   "derived": {
-    "tx_tech_divergence": -3.8648,
-    "oil_yield_shock": 2.3421
+    "tx_tech_divergence": 2.9611,
+    "oil_yield_shock": 0.0
   },
   "contributions": {
-    "tx_night": 1.929,
-    "nasdaq": 0.0939,
-    "sox": 0.8712,
-    "us10y": -0.003,
-    "brent": 0.0415,
-    "usdtwd": -0.001,
-    "tx_tech_divergence": -0.4061,
-    "oil_yield_shock": 0.0014
+    "tx_night": 3.0677,
+    "nasdaq": 0.0426,
+    "sox": 0.0037,
+    "us10y": 0.0004,
+    "brent": -0.0525,
+    "usdtwd": 0.0048,
+    "tx_tech_divergence": 0.3167,
+    "oil_yield_shock": 0.0085
   },
   "model_trained_through": "2024-12-26",
   "errors": []
